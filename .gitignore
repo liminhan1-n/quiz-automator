@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.env
+.env.*
+/build/
+/release/
+/backups/
+/question_images/
+/templates/
+/quiz_automator.json
+/quiz_automator_profiles.json
+/*.png
+*.log
+*.exe
+*.zip
